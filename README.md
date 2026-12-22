@@ -19,7 +19,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a **DevSecOps Engineer** focused on building, automating, and securing cloud infrastructure using Microsoft Azure and Infrastructure as Code.
+I'm a **DevOps Engineer** focused on building, automating, and securing cloud infrastructure using Microsoft Azure and Infrastructure as Code.
 
 - ☁️ Working with Microsoft Azure cloud infrastructure.
 - 🏗️ Building reusable Terraform modules and IaC solutions.
@@ -47,7 +47,7 @@ I'm a **DevSecOps Engineer** focused on building, automating, and securing cloud
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
 </p>
 
-### 🔐 DevSecOps & Security
+### 🔐 DevOps & Security
 <p>
   <img src="https://img.shields.io/badge/Checkov-6C47FF?style=for-the-badge" />
   <img src="https://img.shields.io/badge/tfsec-2E8B57?style=for-the-badge" />
@@ -68,7 +68,7 @@ I'm a **DevSecOps Engineer** focused on building, automating, and securing cloud
 
 ---
 
-## 🔄 My DevSecOps Workflow
+## 🔄 My DevOps Workflow
 
 ```text
         CODE
