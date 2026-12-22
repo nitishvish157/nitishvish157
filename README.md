@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Nitish Kumar
 
-### 🚀 DevSecOps Engineer | Microsoft Azure | Terraform | CI/CD Automation
+### 🚀 DevOps Engineer | Microsoft Azure | Terraform | CI/CD Automation
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Secure+Cloud+Infrastructure;Automating+with+Terraform+%26+CI%2FCD;Integrating+Security+into+DevOps;Learning+and+Growing+Every+Day" alt="Typing SVG" />
